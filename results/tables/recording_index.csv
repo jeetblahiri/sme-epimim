@@ -1,0 +1,447 @@
+path,center,split,cls,label,stem,subject,subtype,n_epochs,group
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/00805.npy,IHBAS,Train,Mimickers,0,00805,00805,,152,IHBAS::00805
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/01934.npy,IHBAS,Train,Mimickers,0,01934,01934,,150,IHBAS::01934
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/03397.npy,IHBAS,Train,Mimickers,0,03397,03397,,150,IHBAS::03397
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/07151.npy,IHBAS,Train,Mimickers,0,07151,07151,,151,IHBAS::07151
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/1001.npy,IHBAS,Train,Mimickers,0,1001,1001,PNES,151,IHBAS::1001
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/10017.npy,IHBAS,Train,Mimickers,0,10017,1001,PNES,155,IHBAS::1001
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/1001705.npy,IHBAS,Train,Mimickers,0,1001705,1001,PNES,152,IHBAS::1001
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/103760.npy,IHBAS,Train,Mimickers,0,103760,103760,,134,IHBAS::103760
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/10653.npy,IHBAS,Train,Mimickers,0,10653,10653,,127,IHBAS::10653
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/11514.npy,IHBAS,Train,Mimickers,0,11514,11514,,153,IHBAS::11514
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/117448.npy,IHBAS,Train,Mimickers,0,117448,117448,,132,IHBAS::117448
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/11929.npy,IHBAS,Train,Mimickers,0,11929,11929,PNES,126,IHBAS::11929
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/12627.npy,IHBAS,Train,Mimickers,0,12627,12627,PNES,150,IHBAS::12627
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/13851.npy,IHBAS,Train,Mimickers,0,13851,13851,COUGH SYNCOPE,150,IHBAS::13851
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/14413.npy,IHBAS,Train,Mimickers,0,14413,14413,PNES,158,IHBAS::14413
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/14759.npy,IHBAS,Train,Mimickers,0,14759,14759,,127,IHBAS::14759
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/15477.npy,IHBAS,Train,Mimickers,0,15477,15477,SYNCOPE,153,IHBAS::15477
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/16285.npy,IHBAS,Train,Mimickers,0,16285,16285,SYNCOPE,156,IHBAS::16285
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/18324.npy,IHBAS,Train,Mimickers,0,18324,18324,PNES,127,IHBAS::18324
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/18791.npy,IHBAS,Train,Mimickers,0,18791,18791,PNES,149,IHBAS::18791
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/190423.npy,IHBAS,Train,Mimickers,0,190423,190423,PNES,151,IHBAS::190423
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/19601.npy,IHBAS,Train,Mimickers,0,19601,19601,PNES,143,IHBAS::19601
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/19883.npy,IHBAS,Train,Mimickers,0,19883,19883,PNES,133,IHBAS::19883
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/20679.npy,IHBAS,Train,Mimickers,0,20679,20679,PNES,150,IHBAS::20679
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/21105.npy,IHBAS,Train,Mimickers,0,21105,21105,HEADACHE,132,IHBAS::21105
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/21251.npy,IHBAS,Train,Mimickers,0,21251,21251,,150,IHBAS::21251
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/2159.npy,IHBAS,Train,Mimickers,0,2159,2159,,150,IHBAS::2159
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/22333.npy,IHBAS,Train,Mimickers,0,22333,22333,,154,IHBAS::22333
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/23468.npy,IHBAS,Train,Mimickers,0,23468,23468,,150,IHBAS::23468
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/25098.npy,IHBAS,Train,Mimickers,0,25098,25098,,150,IHBAS::25098
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/25970.npy,IHBAS,Train,Mimickers,0,25970,25970,SYNCOPE,122,IHBAS::25970
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/27799.npy,IHBAS,Train,Mimickers,0,27799,27799,PNES,132,IHBAS::27799
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/28557.npy,IHBAS,Train,Mimickers,0,28557,28557,SYNCOPE,126,IHBAS::28557
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/29393.npy,IHBAS,Train,Mimickers,0,29393,29393,PNES,126,IHBAS::29393
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/30587.npy,IHBAS,Train,Mimickers,0,30587,30587,PNES,133,IHBAS::30587
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/32605.npy,IHBAS,Train,Mimickers,0,32605,32605,ANXIETY,132,IHBAS::32605
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/34028.npy,IHBAS,Train,Mimickers,0,34028,34028,PNES,151,IHBAS::34028
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/34334.npy,IHBAS,Train,Mimickers,0,34334,34334,SYNCOPE,159,IHBAS::34334
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/3460.npy,IHBAS,Train,Mimickers,0,3460,3460,,152,IHBAS::3460
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/35520.npy,IHBAS,Train,Mimickers,0,35520,35520,PNES,132,IHBAS::35520
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/36991.npy,IHBAS,Train,Mimickers,0,36991,36991,PNES,156,IHBAS::36991
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/38071.npy,IHBAS,Train,Mimickers,0,38071,38071,PNES,121,IHBAS::38071
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/3885.npy,IHBAS,Train,Mimickers,0,3885,3885,FUNCTIONAL MOVEMENT DISORDER,150,IHBAS::3885
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/39509.npy,IHBAS,Train,Mimickers,0,39509,39509,PSUEDO SEIZURE,150,IHBAS::39509
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/4131.npy,IHBAS,Train,Mimickers,0,4131,4131,PNES,157,IHBAS::4131
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/41467.npy,IHBAS,Train,Mimickers,0,41467,41467,,126,IHBAS::41467
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/42114.npy,IHBAS,Train,Mimickers,0,42114,42114,PNES,140,IHBAS::42114
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/42899.npy,IHBAS,Train,Mimickers,0,42899,42899,PNES,145,IHBAS::42899
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/43502.npy,IHBAS,Train,Mimickers,0,43502,43502,,136,IHBAS::43502
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/43702.npy,IHBAS,Train,Mimickers,0,43702,43702,PNES,151,IHBAS::43702
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/46072.npy,IHBAS,Train,Mimickers,0,46072,46072,PNES,123,IHBAS::46072
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/46549.npy,IHBAS,Train,Mimickers,0,46549,46549,SYNCOPE,196,IHBAS::46549
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/46912.npy,IHBAS,Train,Mimickers,0,46912,46912,,180,IHBAS::46912
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/47674.npy,IHBAS,Train,Mimickers,0,47674,47674,PNED,156,IHBAS::47674
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/48092.npy,IHBAS,Train,Mimickers,0,48092,48092,,122,IHBAS::48092
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/48413.npy,IHBAS,Train,Mimickers,0,48413,48413,PSUEDO SEIZURE,212,IHBAS::48413
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/49808.npy,IHBAS,Train,Mimickers,0,49808,49808,,150,IHBAS::49808
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/50019.npy,IHBAS,Train,Mimickers,0,50019,50019,LOC,145,IHBAS::50019
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/5037.npy,IHBAS,Train,Mimickers,0,5037,5037,,165,IHBAS::5037
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/50833.npy,IHBAS,Train,Mimickers,0,50833,50833,,142,IHBAS::50833
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/51020.npy,IHBAS,Train,Mimickers,0,51020,51020,,141,IHBAS::51020
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/51721.npy,IHBAS,Train,Mimickers,0,51721,51721,,154,IHBAS::51721
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/51879.npy,IHBAS,Train,Mimickers,0,51879,51879,PNES,124,IHBAS::51879
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/51901.npy,IHBAS,Train,Mimickers,0,51901,51901,PNES,125,IHBAS::51901
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/52323.npy,IHBAS,Train,Mimickers,0,52323,52323,,130,IHBAS::52323
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/52890.npy,IHBAS,Train,Mimickers,0,52890,52890,PNES,129,IHBAS::52890
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/54065.npy,IHBAS,Train,Mimickers,0,54065,54065,SYNCOPE,136,IHBAS::54065
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/54356.npy,IHBAS,Train,Mimickers,0,54356,54356,JERKING MOVEMENT,135,IHBAS::54356
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/54787.npy,IHBAS,Train,Mimickers,0,54787,54787,PNES,133,IHBAS::54787
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/55104.npy,IHBAS,Train,Mimickers,0,55104,55104,,140,IHBAS::55104
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/55697.npy,IHBAS,Train,Mimickers,0,55697,55697,,144,IHBAS::55697
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/56109.npy,IHBAS,Train,Mimickers,0,56109,56109,,151,IHBAS::56109
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/56364.npy,IHBAS,Train,Mimickers,0,56364,56364,PNES,164,IHBAS::56364
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/57782.npy,IHBAS,Train,Mimickers,0,57782,57782,TREMOR,125,IHBAS::57782
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/57785.npy,IHBAS,Train,Mimickers,0,57785,57785,PNES,146,IHBAS::57785
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/5802.npy,IHBAS,Train,Mimickers,0,5802,5802,PNES,124,IHBAS::5802
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/58514.npy,IHBAS,Train,Mimickers,0,58514,58514,,147,IHBAS::58514
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/5943.npy,IHBAS,Train,Mimickers,0,5943,5943,SYNCOPE,151,IHBAS::5943
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/59496.npy,IHBAS,Train,Mimickers,0,59496,59496,PNES + ABNORMAL BEHAVIOUR,167,IHBAS::59496
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/62469.npy,IHBAS,Train,Mimickers,0,62469,62469,,151,IHBAS::62469
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/62863.npy,IHBAS,Train,Mimickers,0,62863,62863,PNES,154,IHBAS::62863
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/65576.npy,IHBAS,Train,Mimickers,0,65576,65576,PNES,136,IHBAS::65576
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/65825.npy,IHBAS,Train,Mimickers,0,65825,65825,HEADACHES,123,IHBAS::65825
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/68672.npy,IHBAS,Train,Mimickers,0,68672,68672,PNES,126,IHBAS::68672
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/6935.npy,IHBAS,Train,Mimickers,0,6935,6935,PNES,150,IHBAS::6935
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/71964.npy,IHBAS,Train,Mimickers,0,71964,71964,PNES,132,IHBAS::71964
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/73342.npy,IHBAS,Train,Mimickers,0,73342,73342,"HEADACHE,LOC",151,IHBAS::73342
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/83104.npy,IHBAS,Train,Mimickers,0,83104,83104,,126,IHBAS::83104
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/86638.npy,IHBAS,Train,Mimickers,0,86638,86638,,153,IHBAS::86638
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/88607.npy,IHBAS,Train,Mimickers,0,88607,88607,PNES,133,IHBAS::88607
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/90077.npy,IHBAS,Train,Mimickers,0,90077,90077,,150,IHBAS::90077
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/91787.npy,IHBAS,Train,Mimickers,0,91787,91787,,150,IHBAS::91787
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/92199.npy,IHBAS,Train,Mimickers,0,92199,92199,,141,IHBAS::92199
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/92841.npy,IHBAS,Train,Mimickers,0,92841,92841,,127,IHBAS::92841
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/93207.npy,IHBAS,Train,Mimickers,0,93207,93207,,152,IHBAS::93207
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/94907.npy,IHBAS,Train,Mimickers,0,94907,94907,,150,IHBAS::94907
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/96719.npy,IHBAS,Train,Mimickers,0,96719,96719,,150,IHBAS::96719
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/9731.npy,IHBAS,Train,Mimickers,0,9731,9731,,151,IHBAS::9731
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/97787.npy,IHBAS,Train,Mimickers,0,97787,97787,,132,IHBAS::97787
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Mimickers/98015.npy,IHBAS,Train,Mimickers,0,98015,98015,,150,IHBAS::98015
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/10792.npy,IHBAS,Train,Epileptic,1,10792,10792,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,150,IHBAS::10792
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/15720.npy,IHBAS,Train,Epileptic,1,15720,15720,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,150,IHBAS::15720
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/15910.npy,IHBAS,Train,Epileptic,1,15910,15910,Generalized Epilepsy ( GTCS ),132,IHBAS::15910
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/17693.npy,IHBAS,Train,Epileptic,1,17693,17693,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,150,IHBAS::17693
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/18359.npy,IHBAS,Train,Epileptic,1,18359,18359,Generalized Epilepsy ( GTCS ),150,IHBAS::18359
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/18388.npy,IHBAS,Train,Epileptic,1,18388,18388,Focal RT,132,IHBAS::18388
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/18577.npy,IHBAS,Train,Epileptic,1,18577,18577,Focal LT,133,IHBAS::18577
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/18868.npy,IHBAS,Train,Epileptic,1,18868,18868,Generalized Epilepsy ( GTCS ),153,IHBAS::18868
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/19283.npy,IHBAS,Train,Epileptic,1,19283,19283,Generalized Epilepsy ( GTCS ),150,IHBAS::19283
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/19874.npy,IHBAS,Train,Epileptic,1,19874,19874,Generalized Epilepsy ( GTCS ),149,IHBAS::19874
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/19890.npy,IHBAS,Train,Epileptic,1,19890,19890,Generalized Epilepsy ( GTCS ),150,IHBAS::19890
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/19940.npy,IHBAS,Train,Epileptic,1,19940,19940,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,147,IHBAS::19940
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/2176.npy,IHBAS,Train,Epileptic,1,2176,2176,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,109,IHBAS::2176
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/27673.npy,IHBAS,Train,Epileptic,1,27673,27673,Generalized Epilepsy ( GTCS ),150,IHBAS::27673
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/29042.npy,IHBAS,Train,Epileptic,1,29042,29042,Focal,126,IHBAS::29042
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/29753.npy,IHBAS,Train,Epileptic,1,29753,29753,Generalized Epilepsy ( GTCS ),132,IHBAS::29753
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/3285.npy,IHBAS,Train,Epileptic,1,3285,3285,Combined Focal And Generalized,149,IHBAS::3285
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/33033.npy,IHBAS,Train,Epileptic,1,33033,33033,Focal,146,IHBAS::33033
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/3357.npy,IHBAS,Train,Epileptic,1,3357,3357,Focal LT,143,IHBAS::3357
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/34688.npy,IHBAS,Train,Epileptic,1,34688,34688,Focal,128,IHBAS::34688
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/34734.npy,IHBAS,Train,Epileptic,1,34734,34734,Generalized Epilepsy ( GTCS ),126,IHBAS::34734
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/34752.npy,IHBAS,Train,Epileptic,1,34752,34752,Focal,140,IHBAS::34752
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/37336.npy,IHBAS,Train,Epileptic,1,37336,37336,Generalized Epilepsy ( GTCS ),150,IHBAS::37336
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/37847.npy,IHBAS,Train,Epileptic,1,37847,37847,Combined Focal And Generalized,150,IHBAS::37847
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/378739.npy,IHBAS,Train,Epileptic,1,378739,378739,Generalized Epilepsy ( GTCS ),126,IHBAS::378739
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/38457.npy,IHBAS,Train,Epileptic,1,38457,38457,Generalized Epilepsy ( GTCS ),129,IHBAS::38457
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/38564.npy,IHBAS,Train,Epileptic,1,38564,38564,Focal LT,125,IHBAS::38564
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/38721.npy,IHBAS,Train,Epileptic,1,38721,38721,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,139,IHBAS::38721
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/38865.npy,IHBAS,Train,Epileptic,1,38865,38865,Generalized Epilepsy ( GTCS ),126,IHBAS::38865
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/38890.npy,IHBAS,Train,Epileptic,1,38890,38890,Focal,127,IHBAS::38890
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/39183.npy,IHBAS,Train,Epileptic,1,39183,39183,RT Focl to Bilateral Tonic clonic,150,IHBAS::39183
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/39951.npy,IHBAS,Train,Epileptic,1,39951,39951,Generalized Epilepsy ( GTCS ),137,IHBAS::39951
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/40344.npy,IHBAS,Train,Epileptic,1,40344,40344,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,140,IHBAS::40344
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/40386.npy,IHBAS,Train,Epileptic,1,40386,40386,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,120,IHBAS::40386
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/40634.npy,IHBAS,Train,Epileptic,1,40634,40634,Focal,138,IHBAS::40634
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/41747.npy,IHBAS,Train,Epileptic,1,41747,41747,Generalized Epilepsy ( GTCS ),135,IHBAS::41747
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/41900.npy,IHBAS,Train,Epileptic,1,41900,41900,Generalized Epilepsy ( GTCS ),132,IHBAS::41900
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/42514.npy,IHBAS,Train,Epileptic,1,42514,42514,Focal,132,IHBAS::42514
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/42569.npy,IHBAS,Train,Epileptic,1,42569,42569,Generalized Epilepsy ( GTCS ),133,IHBAS::42569
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/42848.npy,IHBAS,Train,Epileptic,1,42848,42848,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,143,IHBAS::42848
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/42924.npy,IHBAS,Train,Epileptic,1,42924,42924,Generalized Epilepsy ( GTCS ),137,IHBAS::42924
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/43744.npy,IHBAS,Train,Epileptic,1,43744,43744,Generalized Epilepsy ( GTCS ),148,IHBAS::43744
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/43970.npy,IHBAS,Train,Epileptic,1,43970,43970,Generalized Epilepsy(GTCS) - JME,112,IHBAS::43970
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/44103.npy,IHBAS,Train,Epileptic,1,44103,44103,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,145,IHBAS::44103
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/44654.npy,IHBAS,Train,Epileptic,1,44654,44654,Focal,134,IHBAS::44654
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/45273.npy,IHBAS,Train,Epileptic,1,45273,45273,Generalized Epilepsy ( GTCS ),8,IHBAS::45273
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/46472.npy,IHBAS,Train,Epileptic,1,46472,46472,Generalized Epilepsy ( GTCS ),121,IHBAS::46472
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/46624.npy,IHBAS,Train,Epileptic,1,46624,46624,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,146,IHBAS::46624
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/47506.npy,IHBAS,Train,Epileptic,1,47506,47506,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,129,IHBAS::47506
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/47744.npy,IHBAS,Train,Epileptic,1,47744,47744,Generalized Epilepsy ( GTCS ),126,IHBAS::47744
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/48770.npy,IHBAS,Train,Epileptic,1,48770,48770,Generalized Epilepsy(GTCS) - JME,139,IHBAS::48770
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/49134.npy,IHBAS,Train,Epileptic,1,49134,49134,Generalized Epilepsy ( GTCS ),137,IHBAS::49134
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/49217.npy,IHBAS,Train,Epileptic,1,49217,49217,Combined Focal And Generalized,137,IHBAS::49217
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/49500.npy,IHBAS,Train,Epileptic,1,49500,49500,Generalized Epilepsy ( GTCS ),144,IHBAS::49500
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/50119.npy,IHBAS,Train,Epileptic,1,50119,50119,Generalized Epilepsy(GTCS) - JME,130,IHBAS::50119
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/50711.npy,IHBAS,Train,Epileptic,1,50711,50711,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,149,IHBAS::50711
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/50984.npy,IHBAS,Train,Epileptic,1,50984,50984,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,129,IHBAS::50984
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/52093.npy,IHBAS,Train,Epileptic,1,52093,52093,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,125,IHBAS::52093
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/52181.npy,IHBAS,Train,Epileptic,1,52181,52181,Focal,148,IHBAS::52181
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/52742.npy,IHBAS,Train,Epileptic,1,52742,52742,Generalized Epilepsy(GTCS) - JME,132,IHBAS::52742
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/52805.npy,IHBAS,Train,Epileptic,1,52805,52805,Generalized Epilepsy ( GTCS ),152,IHBAS::52805
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/53345.npy,IHBAS,Train,Epileptic,1,53345,53345,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,132,IHBAS::53345
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/53923.npy,IHBAS,Train,Epileptic,1,53923,53923,Focal LT,133,IHBAS::53923
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/53994.npy,IHBAS,Train,Epileptic,1,53994,53994,Generalized Epilepsy ( GTCS ),140,IHBAS::53994
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/54142.npy,IHBAS,Train,Epileptic,1,54142,54142,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,125,IHBAS::54142
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/54429.npy,IHBAS,Train,Epileptic,1,54429,54429,LT Focal Bilateral tonic clonic,134,IHBAS::54429
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/54816.npy,IHBAS,Train,Epileptic,1,54816,54816,Generalized Epilepsy ( GTCS ),144,IHBAS::54816
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/56208.npy,IHBAS,Train,Epileptic,1,56208,56208,Generalized Epilepsy(GTCS) - JME,138,IHBAS::56208
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/56248.npy,IHBAS,Train,Epileptic,1,56248,56248,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,120,IHBAS::56248
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/56272.npy,IHBAS,Train,Epileptic,1,56272,56272,Generalized Epilepsy(GTCS) - JME,148,IHBAS::56272
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/56747.npy,IHBAS,Train,Epileptic,1,56747,56747,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,137,IHBAS::56747
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/56770.npy,IHBAS,Train,Epileptic,1,56770,56770,Temporal Focal,142,IHBAS::56770
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/58577.npy,IHBAS,Train,Epileptic,1,58577,58577,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,138,IHBAS::58577
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/58679.npy,IHBAS,Train,Epileptic,1,58679,58679,Generalized Epilepsy ( GTCS ),120,IHBAS::58679
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/58957.npy,IHBAS,Train,Epileptic,1,58957,58957,Generalized Epilepsy ( GTCS ),121,IHBAS::58957
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/59012.npy,IHBAS,Train,Epileptic,1,59012,59012,Generalized Epilepsy ( GTCS ),137,IHBAS::59012
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/59605.npy,IHBAS,Train,Epileptic,1,59605,59605,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,146,IHBAS::59605
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/60226.npy,IHBAS,Train,Epileptic,1,60226,60226,Combined Focal And Generalized,127,IHBAS::60226
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/60298.npy,IHBAS,Train,Epileptic,1,60298,60298,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,138,IHBAS::60298
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/60707.npy,IHBAS,Train,Epileptic,1,60707,60707,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,133,IHBAS::60707
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/61216.npy,IHBAS,Train,Epileptic,1,61216,61216,Generalized Epilepsy ( GTCS ),133,IHBAS::61216
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/61473.npy,IHBAS,Train,Epileptic,1,61473,61473,Focal to Bilateral tonic clonic,133,IHBAS::61473
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/63369.npy,IHBAS,Train,Epileptic,1,63369,63369,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,130,IHBAS::63369
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/64043.npy,IHBAS,Train,Epileptic,1,64043,64043,Generalized Epilepsy ( GTCS ),120,IHBAS::64043
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/65377.npy,IHBAS,Train,Epileptic,1,65377,65377,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,144,IHBAS::65377
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/65469.npy,IHBAS,Train,Epileptic,1,65469,65469,Focal,135,IHBAS::65469
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/65896.npy,IHBAS,Train,Epileptic,1,65896,65896,RT Focl to Bilateral Tonic clonic,120,IHBAS::65896
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/68321.npy,IHBAS,Train,Epileptic,1,68321,68321,Focal,151,IHBAS::68321
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/69002.npy,IHBAS,Train,Epileptic,1,69002,69002,Focal,135,IHBAS::69002
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/69713.npy,IHBAS,Train,Epileptic,1,69713,69713,Generalized Epilepsy ( GTCS ),150,IHBAS::69713
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/69883.npy,IHBAS,Train,Epileptic,1,69883,69883,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,132,IHBAS::69883
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/70592.npy,IHBAS,Train,Epileptic,1,70592,70592,RT Focl to Bilateral Tonic clonic,148,IHBAS::70592
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/70769.npy,IHBAS,Train,Epileptic,1,70769,70769,Generalized Epilepsy ( GTCS ),120,IHBAS::70769
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/73288.npy,IHBAS,Train,Epileptic,1,73288,73288,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,192,IHBAS::73288
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/75603.npy,IHBAS,Train,Epileptic,1,75603,75603,Generalized Epilepsy ( GTCS ),120,IHBAS::75603
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/79095.npy,IHBAS,Train,Epileptic,1,79095,79095,Generalized Epilepsy(GTCS) - JME,133,IHBAS::79095
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/8210.npy,IHBAS,Train,Epileptic,1,8210,8210,Generalized Epilepsy ( GTCS ),121,IHBAS::8210
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/8634.npy,IHBAS,Train,Epileptic,1,8634,8634,Generalized Epilepsy ( GTCS ),132,IHBAS::8634
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/8954.npy,IHBAS,Train,Epileptic,1,8954,8954,Generalized Epilepsy ( GTCS ),126,IHBAS::8954
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Train/Epileptic/9502.npy,IHBAS,Train,Epileptic,1,9502,9502,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,145,IHBAS::9502
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Mimickers/11456.npy,IHBAS,Test,Mimickers,0,11456,11456,SYNCOPE,150,IHBAS::11456
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Mimickers/2640.npy,IHBAS,Test,Mimickers,0,2640,2640,PSUEDOSEIZURE,150,IHBAS::2640
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Mimickers/4628.npy,IHBAS,Test,Mimickers,0,4628,4628,PSUEDOSEIZURE,150,IHBAS::4628
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Mimickers/46368.npy,IHBAS,Test,Mimickers,0,46368,46368,PNES,150,IHBAS::46368
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Mimickers/49911.npy,IHBAS,Test,Mimickers,0,49911,49911,PARAXYSMAL EVENTS,150,IHBAS::49911
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Mimickers/50366.npy,IHBAS,Test,Mimickers,0,50366,50366,RECURRENT PAROXYSMAL EVENTS,151,IHBAS::50366
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Mimickers/52144.npy,IHBAS,Test,Mimickers,0,52144,52144,,150,IHBAS::52144
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Mimickers/54121.npy,IHBAS,Test,Mimickers,0,54121,54121,,150,IHBAS::54121
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Mimickers/64016.npy,IHBAS,Test,Mimickers,0,64016,64016,,151,IHBAS::64016
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Mimickers/70458.npy,IHBAS,Test,Mimickers,0,70458,70458,PROXIMAL BODY MOVEMENT,150,IHBAS::70458
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Mimickers/78131.npy,IHBAS,Test,Mimickers,0,78131,78131,PNES,150,IHBAS::78131
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Mimickers/87507.npy,IHBAS,Test,Mimickers,0,87507,87507,,151,IHBAS::87507
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Mimickers/89179.npy,IHBAS,Test,Mimickers,0,89179,89179,,150,IHBAS::89179
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Mimickers/97786.npy,IHBAS,Test,Mimickers,0,97786,97786,,151,IHBAS::97786
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Mimickers/RL-823.npy,IHBAS,Test,Mimickers,0,RL-823,RL-823,,151,IHBAS::RL-823
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Epileptic/14198.npy,IHBAS,Test,Epileptic,1,14198,14198,Focal,149,IHBAS::14198
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Epileptic/20610.npy,IHBAS,Test,Epileptic,1,20610,20610,Generalized Epilepsy ( GTCS ),150,IHBAS::20610
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Epileptic/23215.npy,IHBAS,Test,Epileptic,1,23215,23215,Combined Focal And Generalized,150,IHBAS::23215
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Epileptic/30888.npy,IHBAS,Test,Epileptic,1,30888,30888,Generalized Epilepsy ( GTCS ),150,IHBAS::30888
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Epileptic/38545.npy,IHBAS,Test,Epileptic,1,38545,38545,Focal,150,IHBAS::38545
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Epileptic/40645.npy,IHBAS,Test,Epileptic,1,40645,40645,Focal,150,IHBAS::40645
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Epileptic/40652.npy,IHBAS,Test,Epileptic,1,40652,40652,Generalized Epilepsy(GTCS) - JME,150,IHBAS::40652
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Epileptic/55336.npy,IHBAS,Test,Epileptic,1,55336,55336,Generalized Epilepsy(GTCS) - JME,150,IHBAS::55336
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Epileptic/56173.npy,IHBAS,Test,Epileptic,1,56173,56173,Combined Focal And Generalized,150,IHBAS::56173
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Epileptic/56689.npy,IHBAS,Test,Epileptic,1,56689,56689,Generalized Epilepsy ( GTCS ),150,IHBAS::56689
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Epileptic/62464.npy,IHBAS,Test,Epileptic,1,62464,62464,Focal RT,150,IHBAS::62464
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Epileptic/63255.npy,IHBAS,Test,Epileptic,1,63255,63255,Generalized Epilepsy(GTCS) - JME,150,IHBAS::63255
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Epileptic/73334.npy,IHBAS,Test,Epileptic,1,73334,73334,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,150,IHBAS::73334
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Epileptic/74985.npy,IHBAS,Test,Epileptic,1,74985,74985,Generalized Epilepsy ( GTCS ),150,IHBAS::74985
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_ihbas/Test/Epileptic/8562.npy,IHBAS,Test,Epileptic,1,8562,8562,Focal,150,IHBAS::8562
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SHPP582741.npy,MAX,Train,Mimickers,0,SHPP582741,SHPP582741,,343,MAX::SHPP582741
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SHPP661027.npy,MAX,Train,Mimickers,0,SHPP661027,SHPP661027,TIA  WITH SD WITH DM WITH HT WITH HYPOTHYROIDISM,186,MAX::SHPP661027
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SHPP672748.npy,MAX,Train,Mimickers,0,SHPP672748,SHPP672748,SYNCOCAL ATTACK,150,MAX::SHPP672748
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SHPP675207.npy,MAX,Train,Mimickers,0,SHPP675207,SHPP675207,NEUROCARDIOGENIC SYNCOPAY,364,MAX::SHPP675207
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKCT337482.npy,MAX,Train,Mimickers,0,SKCT337482,SKCT337482,PNES,252,MAX::SKCT337482
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKCT343011.npy,MAX,Train,Mimickers,0,SKCT343011,SKCT343011,CAD WITH CMP WITH MOBITZ TYPE II,141,MAX::SKCT343011
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKCT383248.npy,MAX,Train,Mimickers,0,SKCT383248,SKCT383248,PSYCHOGENIC EPILEPSY,3047,MAX::SKCT383248
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKCT3832481.npy,MAX,Train,Mimickers,0,SKCT3832481,SKCT383248,PSYCHOGENIC EPILEPSY,1474,MAX::SKCT383248
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKCT431899.npy,MAX,Train,Mimickers,0,SKCT431899,SKCT431899,PNES,203,MAX::SKCT431899
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKCT5041901.npy,MAX,Train,Mimickers,0,SKCT5041901,SKCT5041901,,370,MAX::SKCT5041901
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKCT562231.npy,MAX,Train,Mimickers,0,SKCT562231,SKCT562231,PANIC ATTACK WITH AGAROPHOBIA WITH DEPRESSION,150,MAX::SKCT562231
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKCT563335.npy,MAX,Train,Mimickers,0,SKCT563335,SKCT563335,DISSOCIATIVE REACTION WITH DEPRESSION AND GAD HYPOTHYROIDISM,194,MAX::SKCT563335
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKDD1019463.npy,MAX,Train,Mimickers,0,SKDD1019463,SKDD1019463,HT WITH VASCULAR HEADACHE WITH OLD H/O UNCONSCIOUSNESS CAUSE? MOUNTAIN SIKNESS,182,MAX::SKDD1019463
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKDD1025508.npy,MAX,Train,Mimickers,0,SKDD1025508,SKDD1025508,PERIPHERAL VERTIGO  WITH SD/? TIA,362,MAX::SKDD1025508
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKDD1033110.npy,MAX,Train,Mimickers,0,SKDD1033110,SKDD1033110,TIA CAD PTCA CHF DM HT,381,MAX::SKDD1033110
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKDD3686561.npy,MAX,Train,Mimickers,0,SKDD3686561,SKDD3686561,,1658,MAX::SKDD3686561
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKDD794667.npy,MAX,Train,Mimickers,0,SKDD794667,SKDD794667,HT WITH SYNCOPA ATTACKS-? PNES WITH PERIPHERAL VERTIGO,229,MAX::SKDD794667
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKDD819403.npy,MAX,Train,Mimickers,0,SKDD819403,SKDD819403,SLEEP APNEA,152,MAX::SKDD819403
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKDD846209.npy,MAX,Train,Mimickers,0,SKDD846209,SKDD846209,RT PARIETAL AND OCCIPITAL CALCIFIED LESION WITH HT WITH CKD WITH POST CABG,152,MAX::SKDD846209
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKDD8498841.npy,MAX,Train,Mimickers,0,SKDD8498841,SKDD8498841,,209,MAX::SKDD8498841
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKDD879821.npy,MAX,Train,Mimickers,0,SKDD879821,SKDD879821,SYNCOPY ATTACK,149,MAX::SKDD879821
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKDD8894901.npy,MAX,Train,Mimickers,0,SKDD8894901,SKDD8894901,,82,MAX::SKDD8894901
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKDD891142.npy,MAX,Train,Mimickers,0,SKDD891142,SKDD891142,AUTONNMIC NEUROPATHY WITH PERIPHERL NEUROPATHY,150,MAX::SKDD891142
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKDD903245.npy,MAX,Train,Mimickers,0,SKDD903245,SKDD903245,GAD WITH DEPRESSION WITH POST COVID STATUS,160,MAX::SKDD903245
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKDD904464.npy,MAX,Train,Mimickers,0,SKDD904464,SKDD904464,CONVERSION REACTION (LEFT HEMIPARESIS),151,MAX::SKDD904464
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKDD926213.npy,MAX,Train,Mimickers,0,SKDD926213,SKDD926213,PNES,164,MAX::SKDD926213
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKDD973848.npy,MAX,Train,Mimickers,0,SKDD973848,SKDD973848,DISSOCIATIVE REACTION,194,MAX::SKDD973848
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKDD979209.npy,MAX,Train,Mimickers,0,SKDD979209,SKDD979209,DISSOCIATIVE REACTION,186,MAX::SKDD979209
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKDD980231.npy,MAX,Train,Mimickers,0,SKDD980231,SKDD980231,METABOLIC SEPTIC ENCEPHALOPATHY,156,MAX::SKDD980231
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKDD994250_1.npy,MAX,Train,Mimickers,0,SKDD994250_1,SKDD994250_1,,202,MAX::SKDD994250_1
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS112945.npy,MAX,Train,Mimickers,0,SKMS112945,SKMS112945,SEIZURE DISORDER METABOLIC NEUROCARDIOGENIC SYNCOPY,156,MAX::SKMS112945
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS253681.npy,MAX,Train,Mimickers,0,SKMS253681,SKMS253681,SD (CPS),180,MAX::SKMS253681
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS4312483.npy,MAX,Train,Mimickers,0,SKMS4312483,SKMS4312483,,193,MAX::SKMS4312483
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS464435.npy,MAX,Train,Mimickers,0,SKMS464435,SKMS464435,CARDIAC SYNCOPY,169,MAX::SKMS464435
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS507180.npy,MAX,Train,Mimickers,0,SKMS507180,SKMS507180,SNGLE EPISODE OF UNCONCIOUSNESS (METABOLIC),180,MAX::SKMS507180
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS516323.npy,MAX,Train,Mimickers,0,SKMS516323,SKMS516323,SD(GTCS) WIH PNED,150,MAX::SKMS516323
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS5163233.npy,MAX,Train,Mimickers,0,SKMS5163233,SKMS516323,SD(GTCS) WIH PNED,145,MAX::SKMS516323
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS5286191.npy,MAX,Train,Mimickers,0,SKMS5286191,SKMS528619,SD (CPS) WITH HYPOTHYROIDISM,168,MAX::SKMS528619
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS546795.npy,MAX,Train,Mimickers,0,SKMS546795,SKMS546795,DISSOCIATIVE REACT & GAD,178,MAX::SKMS546795
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS557090.npy,MAX,Train,Mimickers,0,SKMS557090,SKMS557090,PNES,157,MAX::SKMS557090
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS575015.npy,MAX,Train,Mimickers,0,SKMS575015,SKMS575015,PNED,183,MAX::SKMS575015
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS5758661.npy,MAX,Train,Mimickers,0,SKMS5758661,SKMS5758661,,2677,MAX::SKMS5758661
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS576948.npy,MAX,Train,Mimickers,0,SKMS576948,SKMS576948,NEUROCARDIOGENIC SYNCOPY,192,MAX::SKMS576948
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS577205.npy,MAX,Train,Mimickers,0,SKMS577205,SKMS577205,Vasovagal Syncope,151,MAX::SKMS577205
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS578646 (2).npy,MAX,Train,Mimickers,0,SKMS578646 (2),SKMS578646 (2),,180,MAX::SKMS578646 (2)
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS580785.npy,MAX,Train,Mimickers,0,SKMS580785,SKMS580785,NEUROCARDIOGENIC SYNCOPY WITH MYSTHENIA GRAVIS,150,MAX::SKMS580785
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS580810.npy,MAX,Train,Mimickers,0,SKMS580810,SKMS580810,PNES,225,MAX::SKMS580810
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS581131.npy,MAX,Train,Mimickers,0,SKMS581131,SKMS581131,PNES,362,MAX::SKMS581131
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS582550.npy,MAX,Train,Mimickers,0,SKMS582550,SKMS582550,,168,MAX::SKMS582550
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS589913.npy,MAX,Train,Mimickers,0,SKMS589913,SKMS589913,TOURETTS SYNDROME,150,MAX::SKMS589913
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS590305.npy,MAX,Train,Mimickers,0,SKMS590305,SKMS590305,,180,MAX::SKMS590305
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS590489.npy,MAX,Train,Mimickers,0,SKMS590489,SKMS590489,PSYCHOGENIC SD,197,MAX::SKMS590489
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS591007.npy,MAX,Train,Mimickers,0,SKMS591007,SKMS591007,TIA,150,MAX::SKMS591007
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS5926971.npy,MAX,Train,Mimickers,0,SKMS5926971,SKMS5926971,,147,MAX::SKMS5926971
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS593932.npy,MAX,Train,Mimickers,0,SKMS593932,SKMS593932,VASOVAGAL SYNCOPY,150,MAX::SKMS593932
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS593934.npy,MAX,Train,Mimickers,0,SKMS593934,SKMS593934,NEUROCARDIOGENIC SYNCOPY,150,MAX::SKMS593934
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS593980.npy,MAX,Train,Mimickers,0,SKMS593980,SKMS593980,SD(TEMPORAL LOBE EPILEPSY)WITH MTS?,163,MAX::SKMS593980
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS5950372.npy,MAX,Train,Mimickers,0,SKMS5950372,SKMS5950372,,115,MAX::SKMS5950372
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS604138.npy,MAX,Train,Mimickers,0,SKMS604138,SKMS604138,PSYCHOGENIC SD,204,MAX::SKMS604138
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS607896.npy,MAX,Train,Mimickers,0,SKMS607896,SKMS607896,PNES,132,MAX::SKMS607896
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS607953.npy,MAX,Train,Mimickers,0,SKMS607953,SKMS607953,SD WITH LT FRONTAL CALCIFIED GRANULOMA WITH HT WITH DISSOCIATIVE REACTION,285,MAX::SKMS607953
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS610402.npy,MAX,Train,Mimickers,0,SKMS610402,SKMS610402,PNES,156,MAX::SKMS610402
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS616099.npy,MAX,Train,Mimickers,0,SKMS616099,SKMS616099,SD/PNED,361,MAX::SKMS616099
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS616634.npy,MAX,Train,Mimickers,0,SKMS616634,SKMS616634,CONVERSION REACTION-PNES,169,MAX::SKMS616634
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS617037.npy,MAX,Train,Mimickers,0,SKMS617037,SKMS617037,GAD WITH PANIC ATTACKS,148,MAX::SKMS617037
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS618162.npy,MAX,Train,Mimickers,0,SKMS618162,SKMS618162,TIA,138,MAX::SKMS618162
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS620322.npy,MAX,Train,Mimickers,0,SKMS620322,SKMS620322,PNES,150,MAX::SKMS620322
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS621513.npy,MAX,Train,Mimickers,0,SKMS621513,SKMS621513,RECURRENT ATTACK OF TONIC POSTURINY OF LIMBS,192,MAX::SKMS621513
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS6277971.npy,MAX,Train,Mimickers,0,SKMS6277971,SKMS6277971,,2085,MAX::SKMS6277971
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS628272- 2.npy,MAX,Train,Mimickers,0,SKMS628272- 2,SKMS628272- 2,,242,MAX::SKMS628272- 2
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS634725.npy,MAX,Train,Mimickers,0,SKMS634725,SKMS634725,DISSOCIATIVE REACTION,188,MAX::SKMS634725
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS636982.npy,MAX,Train,Mimickers,0,SKMS636982,SKMS636982,DISSOCIATIVE REACTION ?,194,MAX::SKMS636982
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS637939.npy,MAX,Train,Mimickers,0,SKMS637939,SKMS637939,CARDIAC SYNCOPY,185,MAX::SKMS637939
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS640624.npy,MAX,Train,Mimickers,0,SKMS640624,SKMS640624,CONVERSION REACTION WITH MIGRAINWITHOUT AURO,187,MAX::SKMS640624
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS643795.npy,MAX,Train,Mimickers,0,SKMS643795,SKMS643795,PNED,218,MAX::SKMS643795
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS648230.npy,MAX,Train,Mimickers,0,SKMS648230,SKMS648230,DISSOCIATIVE RECTION WITH PIVD WITH CERVICAL CORD INDENTATION WITH OBESITY,162,MAX::SKMS648230
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS648506.npy,MAX,Train,Mimickers,0,SKMS648506,SKMS648506,DISSOCIATIVE REACTION(PNES),240,MAX::SKMS648506
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS655135.npy,MAX,Train,Mimickers,0,SKMS655135,SKMS655135,?SD/ NEUROCARDIOGENIC SYNCOPY,360,MAX::SKMS655135
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS655551.npy,MAX,Train,Mimickers,0,SKMS655551,SKMS655551,TIA,172,MAX::SKMS655551
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS660296.npy,MAX,Train,Mimickers,0,SKMS660296,SKMS660296,SYNCOPAL ATTACK-CAEDIOGENIC/VASOVAGAL WITH SMALL VESEEL DISEASE WITH MIGRAIN,151,MAX::SKMS660296
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS660633.npy,MAX,Train,Mimickers,0,SKMS660633,SKMS660633,VASOVAGAL SYNCOPY,162,MAX::SKMS660633
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS661035.npy,MAX,Train,Mimickers,0,SKMS661035,SKMS661035,DISSOCIATIVE REACTION WITH GAD,150,MAX::SKMS661035
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Mimickers/SKMS664877.npy,MAX,Train,Mimickers,0,SKMS664877,SKMS664877,NEUROCARDIOGENIC SYNCOPY,151,MAX::SKMS664877
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKCT599450.npy,MAX,Train,Epileptic,1,SKCT599450,SKCT599450,,385,MAX::SKCT599450
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKCT658588.npy,MAX,Train,Epileptic,1,SKCT658588,SKCT658588,,364,MAX::SKCT658588
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKDD1014861.npy,MAX,Train,Epileptic,1,SKDD1014861,SKDD1014861,Generalized Epilepsy(GTCS) - JME,363,MAX::SKDD1014861
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKDD1079591.npy,MAX,Train,Epileptic,1,SKDD1079591,SKDD1079591,,364,MAX::SKDD1079591
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKDD1081341.npy,MAX,Train,Epileptic,1,SKDD1081341,SKDD1081341,,774,MAX::SKDD1081341
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKDD1081642.npy,MAX,Train,Epileptic,1,SKDD1081642,SKDD1081642,,218,MAX::SKDD1081642
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKDD1083141.npy,MAX,Train,Epileptic,1,SKDD1083141,SKDD1083141,,774,MAX::SKDD1083141
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKDD10831411.npy,MAX,Train,Epileptic,1,SKDD10831411,SKDD10831411,,1296,MAX::SKDD10831411
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKDD222186.npy,MAX,Train,Epileptic,1,SKDD222186,SKDD222186,,203,MAX::SKDD222186
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKDD590053.npy,MAX,Train,Epileptic,1,SKDD590053,SKDD590053,Generalized Epilepsy ( GTCS ),544,MAX::SKDD590053
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKDD5900531.npy,MAX,Train,Epileptic,1,SKDD5900531,SKDD590053,Generalized Epilepsy ( GTCS ),3146,MAX::SKDD590053
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKDD5900532.npy,MAX,Train,Epileptic,1,SKDD5900532,SKDD590053,Generalized Epilepsy ( GTCS ),816,MAX::SKDD590053
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKDD622001.npy,MAX,Train,Epileptic,1,SKDD622001,SKDD622001,Generalized Epilepsy ( GTCS ),240,MAX::SKDD622001
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKDD6599171.npy,MAX,Train,Epileptic,1,SKDD6599171,SKDD6599171,,230,MAX::SKDD6599171
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKDD883086.npy,MAX,Train,Epileptic,1,SKDD883086,SKDD883086,LT Focal Bilateral tonic clonic,198,MAX::SKDD883086
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKDD890347.npy,MAX,Train,Epileptic,1,SKDD890347,SKDD890347,Generalized Epilepsy ( GTCS ),240,MAX::SKDD890347
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKDD894574.npy,MAX,Train,Epileptic,1,SKDD894574,SKDD894574,,5569,MAX::SKDD894574
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKDD916921 (2).npy,MAX,Train,Epileptic,1,SKDD916921 (2),SKDD916921 (2),,377,MAX::SKDD916921 (2)
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKDD918027.npy,MAX,Train,Epileptic,1,SKDD918027,SKDD918027,Generalized Epilepsy ( GTCS ),360,MAX::SKDD918027
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS192004.npy,MAX,Train,Epileptic,1,SKMS192004,SKMS192004,,360,MAX::SKMS192004
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS224173_1.npy,MAX,Train,Epileptic,1,SKMS224173_1,SKMS224173_1,,152,MAX::SKMS224173_1
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS4352201.npy,MAX,Train,Epileptic,1,SKMS4352201,SKMS4352201,,315,MAX::SKMS4352201
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS452898.npy,MAX,Train,Epileptic,1,SKMS452898,SKMS452898,,209,MAX::SKMS452898
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS456484.npy,MAX,Train,Epileptic,1,SKMS456484,SKMS456484,Generalized Epilepsy(GTCS) - JME,360,MAX::SKMS456484
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS469737_2.npy,MAX,Train,Epileptic,1,SKMS469737_2,SKMS469737_2,,225,MAX::SKMS469737_2
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS4826361.npy,MAX,Train,Epileptic,1,SKMS4826361,SKMS4826361,,5368,MAX::SKMS4826361
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS508560.npy,MAX,Train,Epileptic,1,SKMS508560,SKMS508560,,198,MAX::SKMS508560
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS516689.npy,MAX,Train,Epileptic,1,SKMS516689,SKMS516689,Generalized Epilepsy ( GTCS ),348,MAX::SKMS516689
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS516689_1.npy,MAX,Train,Epileptic,1,SKMS516689_1,SKMS516689_1,,348,MAX::SKMS516689_1
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS528283.npy,MAX,Train,Epileptic,1,SKMS528283,SKMS528283,Generalized Epilepsy ( GTCS ),154,MAX::SKMS528283
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS531263_1.npy,MAX,Train,Epileptic,1,SKMS531263_1,SKMS531263_1,,325,MAX::SKMS531263_1
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS557300.npy,MAX,Train,Epileptic,1,SKMS557300,SKMS557300,Focal,195,MAX::SKMS557300
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS572932(2).npy,MAX,Train,Epileptic,1,SKMS572932(2),SKMS572932(2),,2323,MAX::SKMS572932(2)
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS574542.npy,MAX,Train,Epileptic,1,SKMS574542,SKMS574542,LT Focal Bilateral tonic clonic,220,MAX::SKMS574542
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS576195.npy,MAX,Train,Epileptic,1,SKMS576195,SKMS576195,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,385,MAX::SKMS576195
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS588932.npy,MAX,Train,Epileptic,1,SKMS588932,SKMS588932,RT Focl to Bilateral Tonic clonic,345,MAX::SKMS588932
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS590616.npy,MAX,Train,Epileptic,1,SKMS590616,SKMS590616,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,360,MAX::SKMS590616
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS590828.npy,MAX,Train,Epileptic,1,SKMS590828,SKMS590828,Generalized Epilepsy ( GTCS ),346,MAX::SKMS590828
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS592234_1.npy,MAX,Train,Epileptic,1,SKMS592234_1,SKMS592234_1,,396,MAX::SKMS592234_1
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS592789 (2).npy,MAX,Train,Epileptic,1,SKMS592789 (2),SKMS592789 (2),,234,MAX::SKMS592789 (2)
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS601379.npy,MAX,Train,Epileptic,1,SKMS601379,SKMS601379,Generalized Epilepsy ( GTCS ),3520,MAX::SKMS601379
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS603828.npy,MAX,Train,Epileptic,1,SKMS603828,SKMS603828,Generalized Epilepsy ( GTCS ),2148,MAX::SKMS603828
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS608693 (2).npy,MAX,Train,Epileptic,1,SKMS608693 (2),SKMS608693 (2),,361,MAX::SKMS608693 (2)
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS608693.npy,MAX,Train,Epileptic,1,SKMS608693,SKMS608693,Generalized Epilepsy ( GTCS ),361,MAX::SKMS608693
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS609211.npy,MAX,Train,Epileptic,1,SKMS609211,SKMS609211,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,318,MAX::SKMS609211
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS618437.npy,MAX,Train,Epileptic,1,SKMS618437,SKMS618437,,360,MAX::SKMS618437
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS627209.npy,MAX,Train,Epileptic,1,SKMS627209,SKMS627209,Generalized Epilepsy ( GTCS ),371,MAX::SKMS627209
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS638172.npy,MAX,Train,Epileptic,1,SKMS638172,SKMS638172,LT Focal Bilateral tonic clonic,363,MAX::SKMS638172
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS646513.npy,MAX,Train,Epileptic,1,SKMS646513,SKMS646513,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,213,MAX::SKMS646513
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS648561 (2)10.npy,MAX,Train,Epileptic,1,SKMS648561 (2)10,SKMS648561 (2)10,,3068,MAX::SKMS648561 (2)10
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS648561 (2)2.npy,MAX,Train,Epileptic,1,SKMS648561 (2)2,SKMS648561 (2)2,,2611,MAX::SKMS648561 (2)2
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS64856110.npy,MAX,Train,Epileptic,1,SKMS64856110,SKMS648561,RT Focl to Bilateral Tonic clonic,3068,MAX::SKMS648561
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS6485612.npy,MAX,Train,Epileptic,1,SKMS6485612,SKMS648561,RT Focl to Bilateral Tonic clonic,2611,MAX::SKMS648561
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS651263 (2).npy,MAX,Train,Epileptic,1,SKMS651263 (2),SKMS651263 (2),,359,MAX::SKMS651263 (2)
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS651263.npy,MAX,Train,Epileptic,1,SKMS651263,SKMS651263,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,196,MAX::SKMS651263
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS654504.npy,MAX,Train,Epileptic,1,SKMS654504,SKMS654504,,158,MAX::SKMS654504
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS655386.npy,MAX,Train,Epileptic,1,SKMS655386,SKMS655386,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,215,MAX::SKMS655386
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS656553.npy,MAX,Train,Epileptic,1,SKMS656553,SKMS656553,Generalized Epilepsy ( GTCS ),301,MAX::SKMS656553
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS662570.npy,MAX,Train,Epileptic,1,SKMS662570,SKMS662570,Generalized Epilepsy ( GTCS ),380,MAX::SKMS662570
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS662779.npy,MAX,Train,Epileptic,1,SKMS662779,SKMS662779,Generalized Epilepsy ( GTCS ),221,MAX::SKMS662779
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS663537.npy,MAX,Train,Epileptic,1,SKMS663537,SKMS663537,RT Focl to Bilateral Tonic clonic,301,MAX::SKMS663537
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS665049...npy,MAX,Train,Epileptic,1,SKMS665049..,SKMS665049..,,214,MAX::SKMS665049..
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS6659961.npy,MAX,Train,Epileptic,1,SKMS6659961,SKMS6659961,,570,MAX::SKMS6659961
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS6659962.npy,MAX,Train,Epileptic,1,SKMS6659962,SKMS6659962,,1695,MAX::SKMS6659962
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS667503.npy,MAX,Train,Epileptic,1,SKMS667503,SKMS667503,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,362,MAX::SKMS667503
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS668394.npy,MAX,Train,Epileptic,1,SKMS668394,SKMS668394,Generalized Epilepsy ( GTCS ),378,MAX::SKMS668394
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS671841.npy,MAX,Train,Epileptic,1,SKMS671841,SKMS671841,,152,MAX::SKMS671841
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS671898.npy,MAX,Train,Epileptic,1,SKMS671898,SKMS671898,SSPE,199,MAX::SKMS671898
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS6723521.npy,MAX,Train,Epileptic,1,SKMS6723521,SKMS6723521,,205,MAX::SKMS6723521
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS677136(2).npy,MAX,Train,Epileptic,1,SKMS677136(2),SKMS677136(2),,526,MAX::SKMS677136(2)
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS6771361.npy,MAX,Train,Epileptic,1,SKMS6771361,SKMS6771361,,459,MAX::SKMS6771361
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS6771362.npy,MAX,Train,Epileptic,1,SKMS6771362,SKMS6771362,,1048,MAX::SKMS6771362
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS686829.npy,MAX,Train,Epileptic,1,SKMS686829,SKMS686829,,272,MAX::SKMS686829
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS687192.npy,MAX,Train,Epileptic,1,SKMS687192,SKMS687192,,355,MAX::SKMS687192
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS690662.npy,MAX,Train,Epileptic,1,SKMS690662,SKMS690662,,376,MAX::SKMS690662
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS694656.npy,MAX,Train,Epileptic,1,SKMS694656,SKMS694656,,193,MAX::SKMS694656
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS696926.npy,MAX,Train,Epileptic,1,SKMS696926,SKMS696926,,198,MAX::SKMS696926
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS697860.npy,MAX,Train,Epileptic,1,SKMS697860,SKMS697860,,120,MAX::SKMS697860
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS699776.npy,MAX,Train,Epileptic,1,SKMS699776,SKMS699776,,361,MAX::SKMS699776
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS699791.npy,MAX,Train,Epileptic,1,SKMS699791,SKMS699791,,111,MAX::SKMS699791
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS701843.npy,MAX,Train,Epileptic,1,SKMS701843,SKMS701843,,331,MAX::SKMS701843
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS710956.npy,MAX,Train,Epileptic,1,SKMS710956,SKMS710956,,187,MAX::SKMS710956
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Train/Epileptic/SKMS711027.npy,MAX,Train,Epileptic,1,SKMS711027,SKMS711027,,153,MAX::SKMS711027
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Mimickers/EHPG1007342.npy,MAX,Test,Mimickers,0,EHPG1007342,EHPG1007342,PNED,180,MAX::EHPG1007342
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Mimickers/EHPG649114.npy,MAX,Test,Mimickers,0,EHPG649114,EHPG649114,PNES,266,MAX::EHPG649114
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Mimickers/LJMD271914.npy,MAX,Test,Mimickers,0,LJMD271914,LJMD271914,NEUROCARDIOGENIC SYNCOPY,150,MAX::LJMD271914
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Mimickers/SHBG295788.npy,MAX,Test,Mimickers,0,SHBG295788,SHBG295788,CARDIOGENIC,156,MAX::SHBG295788
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Mimickers/SHBG303724-2.npy,MAX,Test,Mimickers,0,SHBG303724-2,SHBG303724-2,,138,MAX::SHBG303724-2
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Mimickers/SHBG303724.npy,MAX,Test,Mimickers,0,SHBG303724,SHBG303724,PNED,210,MAX::SHBG303724
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Mimickers/SHPP195259.npy,MAX,Test,Mimickers,0,SHPP195259,SHPP195259,SYNCOPAL ATTACK,158,MAX::SHPP195259
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Mimickers/SHPP257108.npy,MAX,Test,Mimickers,0,SHPP257108,SHPP257108,PNES,162,MAX::SHPP257108
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Mimickers/SHPP274676.npy,MAX,Test,Mimickers,0,SHPP274676,SHPP274676,TIA,133,MAX::SHPP274676
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Mimickers/SHPP347105.npy,MAX,Test,Mimickers,0,SHPP347105,SHPP347105,PNES,150,MAX::SHPP347105
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Mimickers/SKDD114783.npy,MAX,Test,Mimickers,0,SKDD114783,SKDD114783,RECURRENT SEIZURE WITH METABOLIC ENCEPHLOPATHY,1393,MAX::SKDD114783
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Mimickers/SKDD152046.npy,MAX,Test,Mimickers,0,SKDD152046,SKDD152046,DISSOCIATIVE REACTION,180,MAX::SKDD152046
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Mimickers/SKDD251205.npy,MAX,Test,Mimickers,0,SKDD251205,SKDD251205,DISSOCIATIVE REACTION,214,MAX::SKDD251205
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Mimickers/SKDD269413.npy,MAX,Test,Mimickers,0,SKDD269413,SKDD269413,RECURRENT UNCONSCIOUSNESS CAUSE-? TIA/? HYPOGLYCEMIA,174,MAX::SKDD269413
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Mimickers/SKDD289828.npy,MAX,Test,Mimickers,0,SKDD289828,SKDD289828,RECURRENT UNCONSCIOUSNESS,183,MAX::SKDD289828
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Mimickers/SKDD321308.npy,MAX,Test,Mimickers,0,SKDD321308,SKDD321308,PNES,247,MAX::SKDD321308
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Mimickers/SKDD336775.npy,MAX,Test,Mimickers,0,SKDD336775,SKDD336775,RECURRENT UNCONSCIOUSNESS CAUSE-UO-?TIA/S D WITH DM WITH HT,138,MAX::SKDD336775
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Mimickers/SKDD372445.npy,MAX,Test,Mimickers,0,SKDD372445,SKDD372445,SYNCOPAL ATTACK,150,MAX::SKDD372445
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Mimickers/SKDD474301.npy,MAX,Test,Mimickers,0,SKDD474301,SKDD474301,PNES/PNED,167,MAX::SKDD474301
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Mimickers/SKDD484179.npy,MAX,Test,Mimickers,0,SKDD484179,SKDD484179,"SYNCOPAL ATTACKS/?SD,TREATED LT TEMPORO PRIETAL PRIMARY CNS LYMPHOCYTIC(REMISSION) WITH HYPOPITUITRISM WITH SEIURES WITH HT WITH DM",150,MAX::SKDD484179
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Mimickers/SKDD556032.npy,MAX,Test,Mimickers,0,SKDD556032,SKDD556032,SD/?TIA WITH DM,138,MAX::SKDD556032
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Mimickers/SKDD571000.npy,MAX,Test,Mimickers,0,SKDD571000,SKDD571000,PNES,193,MAX::SKDD571000
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Mimickers/SKDD729372.npy,MAX,Test,Mimickers,0,SKDD729372,SKDD729372,NEUROCARDIOGENIC SYNCOPY,123,MAX::SKDD729372
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Mimickers/SKDD763845.npy,MAX,Test,Mimickers,0,SKDD763845,SKDD763845,SLEEP PARALYSIS,360,MAX::SKDD763845
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Mimickers/SKDD778120.npy,MAX,Test,Mimickers,0,SKDD778120,SKDD778120,RECENT TIA/? CARDIOGENIC SYNCOPY WITH OLD ISHEMIC STROKE(2017),192,MAX::SKDD778120
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Epileptic/BLKH1224532.npy,MAX,Test,Epileptic,1,BLKH1224532,BLKH1224532,,304,MAX::BLKH1224532
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Epileptic/BLKH713700.npy,MAX,Test,Epileptic,1,BLKH713700,BLKH713700,Generalized Epilepsy(GTCS) - JME,150,MAX::BLKH713700
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Epileptic/EHPG381707.npy,MAX,Test,Epileptic,1,EHPG381707,EHPG381707,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,418,MAX::EHPG381707
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Epileptic/EHPG3817071.npy,MAX,Test,Epileptic,1,EHPG3817071,EHPG381707,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,272,MAX::EHPG381707
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Epileptic/EHPG982798.npy,MAX,Test,Epileptic,1,EHPG982798,EHPG982798,Generalized Epilepsy ( GTCS ),330,MAX::EHPG982798
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Epileptic/LKOW1305178.npy,MAX,Test,Epileptic,1,LKOW1305178,LKOW1305178,,197,MAX::LKOW1305178
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Epileptic/MAXO101163.npy,MAX,Test,Epileptic,1,MAXO101163,MAXO101163,LT Focal Bilateral tonic clonic,3968,MAX::MAXO101163
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Epileptic/MAXO1011631.npy,MAX,Test,Epileptic,1,MAXO1011631,MAXO101163,LT Focal Bilateral tonic clonic,213,MAX::MAXO101163
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Epileptic/SHBG59738.npy,MAX,Test,Epileptic,1,SHBG59738,SHBG59738,Generalized Epilepsy ( GTCS ),360,MAX::SHBG59738
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Epileptic/SHPS115885.npy,MAX,Test,Epileptic,1,SHPS115885,SHPS115885,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,228,MAX::SHPS115885
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Epileptic/SKDD10813411.npy,MAX,Test,Epileptic,1,SKDD10813411,SKDD10813411,,1296,MAX::SKDD10813411
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Epileptic/SKDD6599172.npy,MAX,Test,Epileptic,1,SKDD6599172,SKDD6599172,,125,MAX::SKDD6599172
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Epileptic/SKDD7113803.npy,MAX,Test,Epileptic,1,SKDD7113803,SKDD711380,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,135,MAX::SKDD711380
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Epileptic/SKDD7406881.npy,MAX,Test,Epileptic,1,SKDD7406881,SKDD7406881,,147,MAX::SKDD7406881
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Epileptic/SKDD8945741.npy,MAX,Test,Epileptic,1,SKDD8945741,SKDD8945741,,2868,MAX::SKDD8945741
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Epileptic/SKDD8945742.npy,MAX,Test,Epileptic,1,SKDD8945742,SKDD8945742,,87,MAX::SKDD8945742
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Epileptic/SKDD9057051.npy,MAX,Test,Epileptic,1,SKDD9057051,SKDD9057051,,295,MAX::SKDD9057051
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Epileptic/SKDD9057052.npy,MAX,Test,Epileptic,1,SKDD9057052,SKDD9057052,,1126,MAX::SKDD9057052
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Epileptic/SKDD9057053.npy,MAX,Test,Epileptic,1,SKDD9057053,SKDD9057053,,758,MAX::SKDD9057053
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Epileptic/SKDD9156511.npy,MAX,Test,Epileptic,1,SKDD9156511,SKDD915651,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,154,MAX::SKDD915651
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Epileptic/SKMS244449.npy,MAX,Test,Epileptic,1,SKMS244449,SKMS244449,LT Focal Bilateral tonic clonic,204,MAX::SKMS244449
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Epileptic/SKMS254747.npy,MAX,Test,Epileptic,1,SKMS254747,SKMS254747,RT Focl to Bilateral Tonic clonic,186,MAX::SKMS254747
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Epileptic/SKMS266378.npy,MAX,Test,Epileptic,1,SKMS266378,SKMS266378,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,111,MAX::SKMS266378
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Epileptic/SKMS357903.npy,MAX,Test,Epileptic,1,SKMS357903,SKMS357903,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,216,MAX::SKMS357903
+/Users/jeetblahiri/Documents/PhD/Ongoing works/SME_Biomarker_EpiMim/preprocessed_max/Test/Epileptic/SKMS377127.npy,MAX,Test,Epileptic,1,SKMS377127,SKMS377127,Generalized Epilepsy ( GTCS ) - Primary Generalized Epilepsy,150,MAX::SKMS377127

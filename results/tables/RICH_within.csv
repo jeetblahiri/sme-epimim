@@ -1,0 +1,73 @@
+center,rep,kind,agg,clf,dim,cid,bal_acc_mean,bal_acc_std,auc_mean,auc_std,f1_macro_mean,f1_macro_std,pooled_auc,pooled_sens,pooled_spec
+IHBAS,BB-vech (baseline),vech,mean,LogReg-L2,190,RW|IHBAS|BB-vech (baseline)|mean|LogReg-L2,0.624,0.0781,0.6784,0.0807,0.6182,0.075,0.678,0.5783,0.6726
+IHBAS,BB-vech (baseline),vech,mean,LDA-shrinkage,190,RW|IHBAS|BB-vech (baseline)|mean|LDA-shrinkage,0.6115,0.0702,0.6768,0.0748,0.6086,0.0699,0.681,0.6,0.6372
+IHBAS,BB-vech (baseline),vech,mean,LinearSVM,190,RW|IHBAS|BB-vech (baseline)|mean|LinearSVM,0.6021,0.0874,0.6599,0.0842,0.5938,0.0842,0.657,0.5739,0.6283
+IHBAS,BB-vech (baseline),vech,meanstd,LogReg-L2,380,RW|IHBAS|BB-vech (baseline)|meanstd|LogReg-L2,0.6192,0.0482,0.6671,0.069,0.6142,0.0448,0.6705,0.5913,0.6593
+IHBAS,BB-vech (baseline),vech,meanstd,LDA-shrinkage,380,RW|IHBAS|BB-vech (baseline)|meanstd|LDA-shrinkage,0.6189,0.0782,0.6783,0.0802,0.6142,0.0774,0.675,0.587,0.6593
+IHBAS,BB-vech (baseline),vech,meanstd,LinearSVM,380,RW|IHBAS|BB-vech (baseline)|meanstd|LinearSVM,0.6093,0.0536,0.6625,0.064,0.6027,0.0493,0.6542,0.5739,0.6549
+IHBAS,MB-power,mbpow,mean,LogReg-L2,95,RW|IHBAS|MB-power|mean|LogReg-L2,0.7044,0.0638,0.7743,0.0814,0.6961,0.0608,0.764,0.6609,0.7434
+IHBAS,MB-power,mbpow,mean,LDA-shrinkage,95,RW|IHBAS|MB-power|mean|LDA-shrinkage,0.7051,0.0751,0.7712,0.0826,0.6937,0.0716,0.7609,0.6391,0.7611
+IHBAS,MB-power,mbpow,mean,LinearSVM,95,RW|IHBAS|MB-power|mean|LinearSVM,0.6826,0.074,0.7539,0.0816,0.6751,0.0738,0.7162,0.6391,0.7257
+IHBAS,MB-power,mbpow,meanstd,LogReg-L2,190,RW|IHBAS|MB-power|meanstd|LogReg-L2,0.6664,0.0733,0.7227,0.0955,0.6598,0.0696,0.7212,0.6522,0.6814
+IHBAS,MB-power,mbpow,meanstd,LDA-shrinkage,190,RW|IHBAS|MB-power|meanstd|LDA-shrinkage,0.6845,0.0845,0.7552,0.0951,0.6733,0.0829,0.7426,0.6435,0.7168
+IHBAS,MB-power,mbpow,meanstd,LinearSVM,190,RW|IHBAS|MB-power|meanstd|LinearSVM,0.6417,0.0726,0.6914,0.0859,0.6363,0.0696,0.6669,0.6261,0.6637
+IHBAS,MB-connectivity,mbconn,mean,LogReg-L2,855,RW|IHBAS|MB-connectivity|mean|LogReg-L2,0.6994,0.072,0.7497,0.0729,0.6953,0.0704,0.7505,0.6957,0.7035
+IHBAS,MB-connectivity,mbconn,mean,LDA-shrinkage,855,RW|IHBAS|MB-connectivity|mean|LDA-shrinkage,0.6957,0.0493,0.7436,0.0737,0.6891,0.0467,0.74,0.6652,0.7212
+IHBAS,MB-connectivity,mbconn,mean,LinearSVM,855,RW|IHBAS|MB-connectivity|mean|LinearSVM,0.6692,0.0785,0.7365,0.0588,0.6644,0.0776,0.7142,0.6478,0.6903
+IHBAS,MB-connectivity,mbconn,meanstd,LogReg-L2,1710,RW|IHBAS|MB-connectivity|meanstd|LogReg-L2,0.6538,0.0605,0.7216,0.0771,0.6494,0.0589,0.719,0.6435,0.6637
+IHBAS,MB-connectivity,mbconn,meanstd,LDA-shrinkage,1710,RW|IHBAS|MB-connectivity|meanstd|LDA-shrinkage,0.646,0.0494,0.6886,0.0638,0.6409,0.0485,0.6865,0.6348,0.6549
+IHBAS,MB-connectivity,mbconn,meanstd,LinearSVM,1710,RW|IHBAS|MB-connectivity|meanstd|LinearSVM,0.6488,0.0554,0.6978,0.0717,0.6446,0.0537,0.679,0.6304,0.6681
+IHBAS,MB-full (conn+pow),mbfull,mean,LogReg-L2,950,RW|IHBAS|MB-full (conn+pow)|mean|LogReg-L2,0.7196,0.0771,0.7746,0.06,0.7152,0.0757,0.7738,0.713,0.7257
+IHBAS,MB-full (conn+pow),mbfull,mean,LDA-shrinkage,950,RW|IHBAS|MB-full (conn+pow)|mean|LDA-shrinkage,0.7091,0.0556,0.7681,0.0633,0.7029,0.0568,0.7613,0.6783,0.7345
+IHBAS,MB-full (conn+pow),mbfull,mean,LinearSVM,950,RW|IHBAS|MB-full (conn+pow)|mean|LinearSVM,0.6972,0.0539,0.7513,0.0465,0.6934,0.0543,0.7284,0.6957,0.6991
+IHBAS,MB-full (conn+pow),mbfull,meanstd,LogReg-L2,1900,RW|IHBAS|MB-full (conn+pow)|meanstd|LogReg-L2,0.6695,0.0528,0.7395,0.0719,0.6646,0.0501,0.7342,0.6739,0.6637
+IHBAS,MB-full (conn+pow),mbfull,meanstd,LDA-shrinkage,1900,RW|IHBAS|MB-full (conn+pow)|meanstd|LDA-shrinkage,0.645,0.0431,0.7004,0.0637,0.6401,0.0412,0.6972,0.6261,0.6637
+IHBAS,MB-full (conn+pow),mbfull,meanstd,LinearSVM,1900,RW|IHBAS|MB-full (conn+pow)|meanstd|LinearSVM,0.647,0.0559,0.7221,0.0642,0.6421,0.0537,0.7,0.6348,0.6593
+IHBAS,MB-vech,mbvech,mean,LogReg-L2,950,RW|IHBAS|MB-vech|mean|LogReg-L2,0.7182,0.0851,0.7668,0.0669,0.7148,0.085,0.7666,0.713,0.7257
+IHBAS,MB-vech,mbvech,mean,LDA-shrinkage,950,RW|IHBAS|MB-vech|mean|LDA-shrinkage,0.7367,0.0784,0.7847,0.0597,0.7328,0.0775,0.7846,0.7348,0.7389
+IHBAS,MB-vech,mbvech,mean,LinearSVM,950,RW|IHBAS|MB-vech|mean|LinearSVM,0.7076,0.0622,0.7588,0.0574,0.704,0.0635,0.7367,0.6957,0.7212
+IHBAS,MB-vech,mbvech,meanstd,LogReg-L2,1900,RW|IHBAS|MB-vech|meanstd|LogReg-L2,0.6931,0.0802,0.7599,0.1042,0.6861,0.0787,0.7557,0.6826,0.6947
+IHBAS,MB-vech,mbvech,meanstd,LDA-shrinkage,1900,RW|IHBAS|MB-vech|meanstd|LDA-shrinkage,0.7006,0.0705,0.772,0.099,0.6934,0.0727,0.7663,0.6696,0.7257
+IHBAS,MB-vech,mbvech,meanstd,LinearSVM,1900,RW|IHBAS|MB-vech|meanstd|LinearSVM,0.6816,0.0693,0.7479,0.09,0.6757,0.0672,0.7337,0.6609,0.6991
+IHBAS,MB-logm (tangent),mblogm,mean,LogReg-L2,950,RW|IHBAS|MB-logm (tangent)|mean|LogReg-L2,0.6426,0.1009,0.6792,0.1005,0.6343,0.0984,0.6694,0.6043,0.677
+IHBAS,MB-logm (tangent),mblogm,mean,LDA-shrinkage,950,RW|IHBAS|MB-logm (tangent)|mean|LDA-shrinkage,0.6428,0.0907,0.6691,0.1101,0.6253,0.0861,0.6551,0.5,0.7788
+IHBAS,MB-logm (tangent),mblogm,mean,LinearSVM,950,RW|IHBAS|MB-logm (tangent)|mean|LinearSVM,0.5946,0.0671,0.64,0.0756,0.582,0.0649,0.616,0.5261,0.6504
+IHBAS,MB-logm (tangent),mblogm,meanstd,LogReg-L2,1900,RW|IHBAS|MB-logm (tangent)|meanstd|LogReg-L2,0.6319,0.078,0.6676,0.0681,0.6196,0.0761,0.651,0.5696,0.677
+IHBAS,MB-logm (tangent),mblogm,meanstd,LDA-shrinkage,1900,RW|IHBAS|MB-logm (tangent)|meanstd|LDA-shrinkage,0.6627,0.0853,0.6791,0.0767,0.6476,0.0807,0.6582,0.5565,0.7566
+IHBAS,MB-logm (tangent),mblogm,meanstd,LinearSVM,1900,RW|IHBAS|MB-logm (tangent)|meanstd|LinearSVM,0.5969,0.0939,0.6365,0.075,0.5845,0.0918,0.6129,0.5391,0.6416
+MAX,BB-vech (baseline),vech,mean,LogReg-L2,190,RW|MAX|BB-vech (baseline)|mean|LogReg-L2,0.637,0.0665,0.6569,0.0714,0.6312,0.0643,0.656,0.6456,0.6226
+MAX,BB-vech (baseline),vech,mean,LDA-shrinkage,190,RW|MAX|BB-vech (baseline)|mean|LDA-shrinkage,0.6587,0.0647,0.6922,0.0745,0.6532,0.0624,0.6852,0.6359,0.6745
+MAX,BB-vech (baseline),vech,mean,LinearSVM,190,RW|MAX|BB-vech (baseline)|mean|LinearSVM,0.5943,0.0618,0.6212,0.0606,0.5902,0.0616,0.5701,0.6262,0.5613
+MAX,BB-vech (baseline),vech,meanstd,LogReg-L2,380,RW|MAX|BB-vech (baseline)|meanstd|LogReg-L2,0.6912,0.0585,0.7339,0.064,0.685,0.0598,0.7267,0.665,0.7123
+MAX,BB-vech (baseline),vech,meanstd,LDA-shrinkage,380,RW|MAX|BB-vech (baseline)|meanstd|LDA-shrinkage,0.7074,0.0642,0.764,0.0505,0.7005,0.0596,0.7551,0.665,0.7406
+MAX,BB-vech (baseline),vech,meanstd,LinearSVM,380,RW|MAX|BB-vech (baseline)|meanstd|LinearSVM,0.666,0.0624,0.709,0.0741,0.66,0.0657,0.6839,0.6602,0.6698
+MAX,MB-power,mbpow,mean,LogReg-L2,95,RW|MAX|MB-power|mean|LogReg-L2,0.7077,0.0566,0.7861,0.058,0.6996,0.0555,0.7761,0.7282,0.6745
+MAX,MB-power,mbpow,mean,LDA-shrinkage,95,RW|MAX|MB-power|mean|LDA-shrinkage,0.7101,0.0557,0.7945,0.0541,0.7043,0.0607,0.782,0.6893,0.7217
+MAX,MB-power,mbpow,mean,LinearSVM,95,RW|MAX|MB-power|mean|LinearSVM,0.7006,0.0589,0.7281,0.0677,0.6917,0.0572,0.7124,0.7233,0.6651
+MAX,MB-power,mbpow,meanstd,LogReg-L2,190,RW|MAX|MB-power|meanstd|LogReg-L2,0.6986,0.0775,0.7744,0.0765,0.6943,0.0767,0.7716,0.6845,0.7075
+MAX,MB-power,mbpow,meanstd,LDA-shrinkage,190,RW|MAX|MB-power|meanstd|LDA-shrinkage,0.6969,0.0381,0.7881,0.0492,0.6928,0.0407,0.7863,0.6553,0.7358
+MAX,MB-power,mbpow,meanstd,LinearSVM,190,RW|MAX|MB-power|meanstd|LinearSVM,0.6624,0.0787,0.7138,0.0902,0.6575,0.0771,0.7014,0.6893,0.6321
+MAX,MB-connectivity,mbconn,mean,LogReg-L2,855,RW|MAX|MB-connectivity|mean|LogReg-L2,0.6656,0.0625,0.7236,0.0538,0.6608,0.0592,0.7158,0.6602,0.6651
+MAX,MB-connectivity,mbconn,mean,LDA-shrinkage,855,RW|MAX|MB-connectivity|mean|LDA-shrinkage,0.647,0.0419,0.7275,0.0521,0.6423,0.0377,0.718,0.6602,0.6274
+MAX,MB-connectivity,mbconn,mean,LinearSVM,855,RW|MAX|MB-connectivity|mean|LinearSVM,0.6568,0.0528,0.7005,0.0521,0.6511,0.0505,0.7053,0.6602,0.6462
+MAX,MB-connectivity,mbconn,meanstd,LogReg-L2,1710,RW|MAX|MB-connectivity|meanstd|LogReg-L2,0.6645,0.0551,0.7507,0.0753,0.6617,0.0563,0.7457,0.6456,0.684
+MAX,MB-connectivity,mbconn,meanstd,LDA-shrinkage,1710,RW|MAX|MB-connectivity|meanstd|LDA-shrinkage,0.6666,0.0804,0.7359,0.0726,0.6644,0.0798,0.7291,0.6796,0.6557
+MAX,MB-connectivity,mbconn,meanstd,LinearSVM,1710,RW|MAX|MB-connectivity|meanstd|LinearSVM,0.6641,0.0695,0.7402,0.0702,0.6602,0.0693,0.727,0.6408,0.684
+MAX,MB-full (conn+pow),mbfull,mean,LogReg-L2,950,RW|MAX|MB-full (conn+pow)|mean|LogReg-L2,0.6901,0.0753,0.7539,0.0587,0.6844,0.0684,0.7483,0.699,0.6745
+MAX,MB-full (conn+pow),mbfull,mean,LDA-shrinkage,950,RW|MAX|MB-full (conn+pow)|mean|LDA-shrinkage,0.687,0.0607,0.7491,0.054,0.6838,0.0578,0.7433,0.6748,0.6981
+MAX,MB-full (conn+pow),mbfull,mean,LinearSVM,950,RW|MAX|MB-full (conn+pow)|mean|LinearSVM,0.6749,0.0711,0.7282,0.0619,0.6674,0.0645,0.7027,0.6893,0.6509
+MAX,MB-full (conn+pow),mbfull,meanstd,LogReg-L2,1900,RW|MAX|MB-full (conn+pow)|meanstd|LogReg-L2,0.6894,0.0637,0.7773,0.057,0.6864,0.0617,0.776,0.6602,0.717
+MAX,MB-full (conn+pow),mbfull,meanstd,LDA-shrinkage,1900,RW|MAX|MB-full (conn+pow)|meanstd|LDA-shrinkage,0.6969,0.0565,0.7469,0.0705,0.6951,0.0557,0.7414,0.7039,0.6934
+MAX,MB-full (conn+pow),mbfull,meanstd,LinearSVM,1900,RW|MAX|MB-full (conn+pow)|meanstd|LinearSVM,0.6878,0.0608,0.762,0.0601,0.6852,0.0589,0.7393,0.6699,0.7075
+MAX,MB-vech,mbvech,mean,LogReg-L2,950,RW|MAX|MB-vech|mean|LogReg-L2,0.6801,0.0794,0.753,0.0579,0.6735,0.0725,0.7437,0.699,0.6509
+MAX,MB-vech,mbvech,mean,LDA-shrinkage,950,RW|MAX|MB-vech|mean|LDA-shrinkage,0.6793,0.0467,0.741,0.0417,0.6731,0.0442,0.7322,0.7039,0.6462
+MAX,MB-vech,mbvech,mean,LinearSVM,950,RW|MAX|MB-vech|mean|LinearSVM,0.6758,0.0825,0.7359,0.0623,0.6708,0.079,0.7088,0.6845,0.6604
+MAX,MB-vech,mbvech,meanstd,LogReg-L2,1900,RW|MAX|MB-vech|meanstd|LogReg-L2,0.6972,0.0905,0.785,0.0482,0.6906,0.0847,0.7764,0.7087,0.6745
+MAX,MB-vech,mbvech,meanstd,LDA-shrinkage,1900,RW|MAX|MB-vech|meanstd|LDA-shrinkage,0.7023,0.0753,0.7925,0.0482,0.6971,0.073,0.7759,0.7233,0.6745
+MAX,MB-vech,mbvech,meanstd,LinearSVM,1900,RW|MAX|MB-vech|meanstd|LinearSVM,0.7101,0.0786,0.7773,0.0479,0.7047,0.0746,0.7444,0.7233,0.6887
+MAX,MB-logm (tangent),mblogm,mean,LogReg-L2,950,RW|MAX|MB-logm (tangent)|mean|LogReg-L2,0.6213,0.0649,0.673,0.0915,0.6146,0.063,0.6647,0.6068,0.6321
+MAX,MB-logm (tangent),mblogm,mean,LDA-shrinkage,950,RW|MAX|MB-logm (tangent)|mean|LDA-shrinkage,0.6873,0.0703,0.7597,0.0795,0.678,0.0776,0.7345,0.5437,0.8255
+MAX,MB-logm (tangent),mblogm,mean,LinearSVM,950,RW|MAX|MB-logm (tangent)|mean|LinearSVM,0.5637,0.0566,0.5851,0.0836,0.5588,0.0553,0.5316,0.5388,0.5896
+MAX,MB-logm (tangent),mblogm,meanstd,LogReg-L2,1900,RW|MAX|MB-logm (tangent)|meanstd|LogReg-L2,0.658,0.0719,0.7199,0.0735,0.6521,0.0711,0.7154,0.6505,0.6604
+MAX,MB-logm (tangent),mblogm,meanstd,LDA-shrinkage,1900,RW|MAX|MB-logm (tangent)|meanstd|LDA-shrinkage,0.6502,0.0597,0.7259,0.0816,0.6437,0.0609,0.7111,0.6068,0.6887
+MAX,MB-logm (tangent),mblogm,meanstd,LinearSVM,1900,RW|MAX|MB-logm (tangent)|meanstd|LinearSVM,0.6403,0.0662,0.6826,0.0837,0.6348,0.0653,0.5777,0.5922,0.684

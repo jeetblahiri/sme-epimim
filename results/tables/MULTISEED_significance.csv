@@ -1,0 +1,7 @@
+setting,clf,comparison,mean_dAUC,dAUC_min,seedpaired_wilcoxon_p,frac_seeds_DeLong_sig,median_DeLong_p
+IHBAS,LogReg-L2,refined vs MB-SME (vech-meanstd),0.0418,0.0241,0.00098,0.7,0.02584
+IHBAS,LogReg-L2,refined vs orig SME (BB-vech),0.1107,0.0862,0.00098,1.0,0.00528
+MAX,LogReg-L2,refined vs MB-SME (vech-meanstd),0.0534,0.0307,0.00098,0.7,0.0212
+MAX,LogReg-L2,refined vs orig SME (BB-vech),0.1825,0.1544,0.00098,1.0,0.0
+POOLED,LogReg-L2,refined vs MB-SME (vech-meanstd),0.0319,0.0145,0.00098,0.5,0.0502
+POOLED,LogReg-L2,refined vs orig SME (BB-vech),0.1006,0.0866,0.00098,1.0,0.00018

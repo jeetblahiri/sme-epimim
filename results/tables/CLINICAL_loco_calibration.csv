@@ -1,0 +1,5 @@
+rep,direction,AUC_naive,BAcc_naive_t0p5,BAcc_threshcal,AUC_featurecal,BAcc_featurecal_t0p5,BAcc_featurecal_threshcal
+MB-vech-meanstd,IHBAS->MAX,0.581,0.568,0.585,0.58,0.565,0.584
+MB-vech-meanstd,MAX->IHBAS,0.661,0.619,0.651,0.671,0.632,0.643
+MB-vech-traj,IHBAS->MAX,0.578,0.568,0.603,0.58,0.56,0.585
+MB-vech-traj,MAX->IHBAS,0.578,0.584,0.591,0.589,0.579,0.606

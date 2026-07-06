@@ -1,0 +1,10 @@
+subtype,n,mean_P_epilepsy,recognition
+Epi: Combined,6,0.817,0.833
+Epi: Focal,31,0.632,0.645
+Epi: Generalized,102,0.628,0.657
+Epi: JME,13,0.521,0.538
+Epi: Other/Unspecified,66,0.731,0.727
+Mim: Other/Unspecified,100,0.269,0.73
+Mim: Psychogenic/PNES,79,0.323,0.696
+Mim: Syncope,30,0.275,0.733
+Mim: TIA,10,0.32,0.8

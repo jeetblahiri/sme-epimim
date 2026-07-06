@@ -1,0 +1,23 @@
+test,center,clf,comp,wilcoxon_balacc_p,delta_balacc,wilcoxon_auc_p,delong_auc_vech,delong_auc_pocr,delong_p,mcnemar_p,mcnemar_n01,mcnemar_n10
+within_CV,IHBAS,LDA-shrinkage,vech_p1 vs POCR (meanstd),0.6406,0.0007,0.4453,0.675,0.6639,0.60386,,,
+within_CV,IHBAS,LDA-shrinkage,vech_p2 vs POCR (meanstd),1.0,-0.0022,0.7695,0.6685,0.6639,0.83283,,,
+within_CV,IHBAS,LogReg-L2,vech_p1 vs POCR (meanstd),0.7695,-0.009,0.7695,0.6705,0.6618,0.71531,,,
+within_CV,IHBAS,LogReg-L2,vech_p2 vs POCR (meanstd),0.6953,-0.0136,0.8457,0.6608,0.6618,0.96639,,,
+within_CV,MAX,LDA-shrinkage,vech_p1 vs POCR (meanstd),0.0039,0.1024,0.002,0.7551,0.6078,0.0,,,
+within_CV,MAX,LDA-shrinkage,vech_p2 vs POCR (meanstd),0.0117,0.0811,0.002,0.7381,0.6078,0.0,,,
+within_CV,MAX,LogReg-L2,vech_p1 vs POCR (meanstd),0.002,0.0856,0.002,0.7267,0.603,1e-05,,,
+within_CV,MAX,LogReg-L2,vech_p2 vs POCR (meanstd),0.0098,0.0633,0.0039,0.7091,0.603,0.00011,,,
+heldout,pooled,LDA-shrinkage,vech_p1 vs POCR (mean),,,,0.6513,0.6447,0.92355,1.0,15.0,14.0
+heldout,pooled,LDA-shrinkage,vech_p2 vs POCR (mean),,,,0.6803,0.6447,0.61735,1.0,17.0,16.0
+heldout,pooled,LDA-shrinkage,vech_p1 vs POCR (meanstd),,,,0.7184,0.7237,0.93624,1.0,14.0,15.0
+heldout,pooled,LDA-shrinkage,vech_p2 vs POCR (meanstd),,,,0.6941,0.7237,0.63129,0.5572,15.0,11.0
+heldout,pooled,LogReg-L2,vech_p1 vs POCR (mean),,,,0.6303,0.6204,0.89385,1.0,14.0,14.0
+heldout,pooled,LogReg-L2,vech_p2 vs POCR (mean),,,,0.6204,0.6204,1.0,1.0,15.0,15.0
+heldout,pooled,LogReg-L2,vech_p1 vs POCR (meanstd),,,,0.6454,0.7191,0.31934,0.36159,18.0,12.0
+heldout,pooled,LogReg-L2,vech_p2 vs POCR (meanstd),,,,0.6493,0.7191,0.30506,0.04329,18.0,7.0
+heldout,pooled,LinearSVM,vech_p1 vs POCR (mean),,,,0.5322,0.6217,0.21553,0.85055,15.0,13.0
+heldout,pooled,LinearSVM,vech_p2 vs POCR (mean),,,,0.5539,0.6217,0.38868,0.29621,20.0,13.0
+heldout,pooled,LinearSVM,vech_p1 vs POCR (meanstd),,,,0.6092,0.7171,0.16081,0.14961,20.0,11.0
+heldout,pooled,LinearSVM,vech_p2 vs POCR (meanstd),,,,0.6355,0.7171,0.24459,0.05224,19.0,8.0
+permutation_vs_chance,pooled-heldout,LDA-shrinkage,vech_p1 balacc>chance,,0.1642,,,,0.0035,,,
+permutation_vs_chance,pooled-heldout,LogReg-L2,vech_p1 balacc>chance,,0.1002,,,,0.05997,,,

@@ -1,0 +1,5 @@
+scenario,n_subjects,auc
+matched (all subtypes),271,0.68
+drop PNES,192,0.689
+drop Generalized epi,156,0.732
+drop PNES + Generalized,77,0.762

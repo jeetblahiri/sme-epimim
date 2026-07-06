@@ -1,0 +1,9 @@
+center,comp,delta_balacc,wilcoxon_p,auc_mb,auc_bb,delong_p
+IHBAS,"MB-full (conn+pow) vs BB-vech (meanstd,LDA)",0.0261,0.3223,0.6972,0.675,0.38413
+IHBAS,"MB-connectivity vs BB-vech (meanstd,LDA)",0.027,0.3594,0.6865,0.675,0.66197
+IHBAS,"MB-vech vs BB-vech (meanstd,LDA)",0.0816,0.0137,0.7663,0.675,0.00011
+IHBAS,"MB-logm (tangent) vs BB-vech (meanstd,LDA)",0.0438,0.0195,0.6582,0.675,0.55444
+MAX,"MB-full (conn+pow) vs BB-vech (meanstd,LDA)",-0.0104,0.8203,0.7414,0.7551,0.59827
+MAX,"MB-connectivity vs BB-vech (meanstd,LDA)",-0.0408,0.2051,0.7291,0.7551,0.32122
+MAX,"MB-vech vs BB-vech (meanstd,LDA)",-0.005,1.0,0.7759,0.7551,0.36963
+MAX,"MB-logm (tangent) vs BB-vech (meanstd,LDA)",-0.0572,0.0742,0.7111,0.7551,0.1151

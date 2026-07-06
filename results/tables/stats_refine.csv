@@ -1,0 +1,7 @@
+center,comp,d_auc,auc_refined,auc_base,delong_p,wilcoxon_auc_p,wilcoxon_balacc_p
+IHBAS,MB-vech-traj vs MB-SME,0.0421,0.7977,0.7557,0.00227,0.0195,0.4316
+IHBAS,MB-vech-traj vs orig SME,0.1197,0.7977,0.678,0.0,0.0195,0.0371
+IHBAS,MB-vech-traj vs chance (perm),,0.7977,,0.0005,,
+MAX,MB-vech-traj vs MB-SME,0.0543,0.8306,0.7764,0.00162,0.0137,0.0547
+MAX,MB-vech-traj vs orig SME,0.1746,0.8306,0.656,0.0,0.002,0.002
+MAX,MB-vech-traj vs chance (perm),,0.8306,,0.0005,,

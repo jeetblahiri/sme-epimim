@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+results/features/
+results/store/
+preprocessed_ihbas/
+preprocessed_max/
+*.edf
+*.fif
+*.npz
+*.pkl
+

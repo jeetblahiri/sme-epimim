@@ -1,0 +1,29 @@
+center,rep,clf,dim,cid,bal_acc_mean,bal_acc_std,auc_mean,auc_std,f1_macro_mean,f1_macro_std,pooled_auc,pooled_sens,pooled_spec,boot_balacc_lo,boot_balacc_hi
+IHBAS,BB-vech-mean (orig SME),LDA-shrinkage,190,RFW|IHBAS|BB-vech-mean (orig SME)|LDA-shrinkage,0.6115,0.0702,0.6768,0.0748,0.6086,0.0699,0.681,0.6,0.6372,0.5726,0.6605
+IHBAS,BB-vech-mean (orig SME),LogReg-L2,190,RFW|IHBAS|BB-vech-mean (orig SME)|LogReg-L2,0.624,0.0781,0.6784,0.0807,0.6182,0.075,0.678,0.5783,0.6726,0.5839,0.6681
+IHBAS,MB-vech-meanstd (MB-SME),LDA-shrinkage,1900,RFW|IHBAS|MB-vech-meanstd (MB-SME)|LDA-shrinkage,0.7006,0.0705,0.772,0.099,0.6934,0.0727,0.7663,0.6696,0.7257,0.6541,0.7369
+IHBAS,MB-vech-meanstd (MB-SME),LogReg-L2,1900,RFW|IHBAS|MB-vech-meanstd (MB-SME)|LogReg-L2,0.6931,0.0802,0.7599,0.1042,0.6861,0.0787,0.7557,0.6826,0.6947,0.6431,0.7303
+IHBAS,MB-power-mean,LDA-shrinkage,95,RFW|IHBAS|MB-power-mean|LDA-shrinkage,0.7051,0.0751,0.7712,0.0826,0.6937,0.0716,0.7609,0.6391,0.7611,0.6595,0.7377
+IHBAS,MB-power-mean,LogReg-L2,95,RFW|IHBAS|MB-power-mean|LogReg-L2,0.7044,0.0638,0.7743,0.0814,0.6961,0.0608,0.764,0.6609,0.7434,0.6593,0.7424
+IHBAS,MB-logm-mean (tangent),LDA-shrinkage,950,RFW|IHBAS|MB-logm-mean (tangent)|LDA-shrinkage,0.6428,0.0907,0.6691,0.1101,0.6253,0.0861,0.6551,0.5,0.7788,0.5954,0.6834
+IHBAS,MB-logm-mean (tangent),LogReg-L2,950,RFW|IHBAS|MB-logm-mean (tangent)|LogReg-L2,0.6426,0.1009,0.6792,0.1005,0.6343,0.0984,0.6694,0.6043,0.677,0.5997,0.6839
+IHBAS,MB-power-traj,LDA-shrinkage,475,RFW|IHBAS|MB-power-traj|LDA-shrinkage,0.6874,0.0544,0.7337,0.075,0.6806,0.0513,0.725,0.6783,0.6903,0.6421,0.7256
+IHBAS,MB-power-traj,LogReg-L2,475,RFW|IHBAS|MB-power-traj|LogReg-L2,0.6675,0.0662,0.7204,0.0745,0.6626,0.0623,0.7174,0.6696,0.6637,0.6216,0.7107
+IHBAS,MB-vech-traj (refined),LDA-shrinkage,4750,RFW|IHBAS|MB-vech-traj (refined)|LDA-shrinkage,0.7271,0.0713,0.8033,0.117,0.7224,0.0711,0.7978,0.713,0.7389,0.6835,0.7674
+IHBAS,MB-vech-traj (refined),LogReg-L2,4750,RFW|IHBAS|MB-vech-traj (refined)|LogReg-L2,0.7181,0.089,0.7937,0.1231,0.7127,0.087,0.7977,0.713,0.7212,0.6755,0.7597
+IHBAS,ENSEMBLE(vech+pow)-traj,LDA-shrinkage,-1,RFW|IHBAS|ENSEMBLE(vech+pow)-traj|LDA-shrinkage,0.7469,0.0651,0.7924,0.0726,,,0.7854,0.7261,0.7611,0.7014,0.7844
+IHBAS,ENSEMBLE(vech+pow)-traj,LogReg-L2,-1,RFW|IHBAS|ENSEMBLE(vech+pow)-traj|LogReg-L2,0.7403,0.0718,0.792,0.0964,,,0.792,0.7304,0.7478,0.6962,0.7768
+MAX,BB-vech-mean (orig SME),LDA-shrinkage,190,RFW|MAX|BB-vech-mean (orig SME)|LDA-shrinkage,0.6587,0.0647,0.6922,0.0745,0.6532,0.0624,0.6852,0.6359,0.6745,0.61,0.7015
+MAX,BB-vech-mean (orig SME),LogReg-L2,190,RFW|MAX|BB-vech-mean (orig SME)|LogReg-L2,0.637,0.0665,0.6569,0.0714,0.6312,0.0643,0.656,0.6456,0.6226,0.5857,0.6816
+MAX,MB-vech-meanstd (MB-SME),LDA-shrinkage,1900,RFW|MAX|MB-vech-meanstd (MB-SME)|LDA-shrinkage,0.7023,0.0753,0.7925,0.0482,0.6971,0.073,0.7759,0.7233,0.6745,0.6532,0.7388
+MAX,MB-vech-meanstd (MB-SME),LogReg-L2,1900,RFW|MAX|MB-vech-meanstd (MB-SME)|LogReg-L2,0.6972,0.0905,0.785,0.0482,0.6906,0.0847,0.7764,0.7087,0.6745,0.6448,0.7365
+MAX,MB-power-mean,LDA-shrinkage,95,RFW|MAX|MB-power-mean|LDA-shrinkage,0.7101,0.0557,0.7945,0.0541,0.7043,0.0607,0.782,0.6893,0.7217,0.6591,0.7464
+MAX,MB-power-mean,LogReg-L2,95,RFW|MAX|MB-power-mean|LogReg-L2,0.7077,0.0566,0.7861,0.058,0.6996,0.0555,0.7761,0.7282,0.6745,0.6543,0.7427
+MAX,MB-logm-mean (tangent),LDA-shrinkage,950,RFW|MAX|MB-logm-mean (tangent)|LDA-shrinkage,0.6873,0.0703,0.7597,0.0795,0.678,0.0776,0.7345,0.5437,0.8255,0.643,0.7277
+MAX,MB-logm-mean (tangent),LogReg-L2,950,RFW|MAX|MB-logm-mean (tangent)|LogReg-L2,0.6213,0.0649,0.673,0.0915,0.6146,0.063,0.6647,0.6068,0.6321,0.5743,0.6645
+MAX,MB-power-traj,LDA-shrinkage,475,RFW|MAX|MB-power-traj|LDA-shrinkage,0.7555,0.0569,0.8204,0.0598,0.7515,0.0595,0.8139,0.7136,0.7925,0.7118,0.7924
+MAX,MB-power-traj,LogReg-L2,475,RFW|MAX|MB-power-traj|LogReg-L2,0.7668,0.0472,0.8265,0.0596,0.763,0.0486,0.8268,0.7282,0.8019,0.7219,0.8037
+MAX,MB-vech-traj (refined),LDA-shrinkage,4750,RFW|MAX|MB-vech-traj (refined)|LDA-shrinkage,0.7491,0.0565,0.8193,0.0473,0.7449,0.0557,0.8156,0.7282,0.7642,0.7031,0.7886
+MAX,MB-vech-traj (refined),LogReg-L2,4750,RFW|MAX|MB-vech-traj (refined)|LogReg-L2,0.761,0.0485,0.8325,0.0431,0.7568,0.0473,0.8306,0.7427,0.7736,0.7132,0.7978
+MAX,ENSEMBLE(vech+pow)-traj,LDA-shrinkage,-1,RFW|MAX|ENSEMBLE(vech+pow)-traj|LDA-shrinkage,0.7583,0.0467,0.8416,0.056,,,0.8344,0.7379,0.7736,0.7127,0.795
+MAX,ENSEMBLE(vech+pow)-traj,LogReg-L2,-1,RFW|MAX|ENSEMBLE(vech+pow)-traj|LogReg-L2,0.8008,0.0399,0.858,0.0464,,,0.8515,0.7767,0.8208,0.7573,0.835

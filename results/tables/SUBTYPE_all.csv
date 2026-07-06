@@ -1,0 +1,15 @@
+contrast,feature,clf,n_pos,n_neg,bal_acc,auc,f1_macro,perm_p,cid,n,chance
+GEN_vs_FOCAL,mbpow,LDA-shrinkage,115.0,31.0,0.5074,0.51,0.5032,0.3713,ST|GEN_vs_FOCAL|mbpow|LDA-shrinkage,,
+GEN_vs_FOCAL,mbpow,LogReg-L2,115.0,31.0,0.5259,0.572,0.518,0.2874,ST|GEN_vs_FOCAL|mbpow|LogReg-L2,,
+GEN_vs_FOCAL,mbvech,LDA-shrinkage,115.0,31.0,0.5107,0.5242,0.5108,,ST|GEN_vs_FOCAL|mbvech|LDA-shrinkage,,
+GEN_vs_FOCAL,mbvech,LogReg-L2,115.0,31.0,0.5318,0.599,0.5327,,ST|GEN_vs_FOCAL|mbvech|LogReg-L2,,
+GEN_vs_FOCAL,mbconn,LDA-shrinkage,115.0,31.0,0.5452,0.5408,0.5446,,ST|GEN_vs_FOCAL|mbconn|LDA-shrinkage,,
+GEN_vs_FOCAL,mbconn,LogReg-L2,115.0,31.0,0.5393,0.5966,0.5393,,ST|GEN_vs_FOCAL|mbconn|LogReg-L2,,
+PNES_vs_SYNC,mbpow,LDA-shrinkage,79.0,30.0,0.5809,0.6246,0.5817,0.0559,ST|PNES_vs_SYNC|mbpow|LDA-shrinkage,,
+PNES_vs_SYNC,mbpow,LogReg-L2,79.0,30.0,0.6318,0.642,0.6235,0.022,ST|PNES_vs_SYNC|mbpow|LogReg-L2,,
+PNES_vs_SYNC,mbvech,LDA-shrinkage,79.0,30.0,0.5329,0.5276,0.5335,,ST|PNES_vs_SYNC|mbvech|LDA-shrinkage,,
+PNES_vs_SYNC,mbvech,LogReg-L2,79.0,30.0,0.5223,0.5525,0.522,,ST|PNES_vs_SYNC|mbvech|LogReg-L2,,
+PNES_vs_SYNC,mbconn,LDA-shrinkage,79.0,30.0,0.5924,0.6593,0.5933,,ST|PNES_vs_SYNC|mbconn|LDA-shrinkage,,
+PNES_vs_SYNC,mbconn,LogReg-L2,79.0,30.0,0.6289,0.698,0.6282,,ST|PNES_vs_SYNC|mbconn|LogReg-L2,,
+COARSE4,mbpow,LogReg-L2,,,0.3866,,0.3786,,,242.0,0.25
+COARSE4,mbvech,LogReg-L2,,,0.3511,,0.3501,,,242.0,0.25
